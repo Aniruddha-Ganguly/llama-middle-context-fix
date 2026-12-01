@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyTorch / HuggingFace caches
+.huggingface/
+cache/
+downloads/
+
+# Model checkpoints (large files)
+*.bin
+*.pth
+*.pt
+*.safetensors
+
+# Experiment logs & data
+wandb/
+mlruns/
+data/*.parquet
+data/*.json  # Keep JSON configs, exclude large result files
+logs/
+*.log
+
+# Temporary / scratch
+tmp/
+scratch/
+*.tmp
+
+# Notebook outputs
+.notebook_cache/
