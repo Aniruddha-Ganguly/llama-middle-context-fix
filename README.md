@@ -94,7 +94,7 @@ python train_wri.py --sweep-k "512,1024,2048,4096" --cross-window-percent 0.2
 See GitHub Issues for task breakdown (T-01 to T-10):
 
 - [x] T-01: Create GitHub repo
-- [ ] T-02: Environment setup
+- [ ] T-02: Environment setup (`src/env_check.py`) ← **PR Ready**
 - [ ] T-03: Diagnostic Suite (Phase 1)
 - [ ] T-04: RoFormer baseline (Phase 2)
 - [ ] T-05: LongRoPE baseline (Phase 2)
